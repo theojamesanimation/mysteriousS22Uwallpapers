@@ -1,7 +1,7 @@
 <div align="center">
 
 # Mysterious S22 Ultra Wallpapers
-A border wallpaper for the S22 Ultra, based on the <a href="https://heyeased.weebly.com/)">Mysterious iPhone Wallpaper</a>.
+A border wallpaper for the S22 Ultra, based on the <a href="https://heyeased.weebly.com/">Mysterious iPhone Wallpaper</a>.
 
 <hr>
 
