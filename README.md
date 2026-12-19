@@ -60,6 +60,6 @@ A border wallpaper for the S22 Ultra, based on the <a href="https://heyeased.wee
   </tr>
 </table>
 
-<a href="https://theojamesanimation.github.io/mysteriousS22Uwallpapers/">check out the website for this.</a>.
+
 
 </div>
