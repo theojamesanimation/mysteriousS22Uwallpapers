@@ -62,13 +62,13 @@ A border wallpaper for the S22 Ultra, based on the <a href="https://heyeased.wee
 VV check these out VV
 <br>
 
-<a href="YOUR_TIKTOK_LINK_HERE">
+<a href="https://www.tiktok.com/@theojamesanimation">
   <img src="https://static.vecteezy.com/system/resources/thumbnails/020/964/382/small/tiktok-circle-icon-for-web-design-free-png.png" alt="TikTok" width="50">
 </a>
-<a href="YOUR_YOUTUBE_LINK_HERE">
+<a href="https://www.youtube.com/@theojamesanimation/">
   <img src="https://www.svgrepo.com/show/416500/youtube-circle-logo.svg" alt="YouTube" width="50">
 </a>
-<a href="YOUR_INSTAGRAM_LINK_HERE">
+<a href="https://www.instagram.com/theojamesanimation">
   <img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e7/Instagram_logo_2016.svg/3840px-Instagram_logo_2016.svg.png?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail" alt="Instagram" width="50">
 </a>
 
